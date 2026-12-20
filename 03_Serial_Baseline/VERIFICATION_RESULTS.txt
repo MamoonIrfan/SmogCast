@@ -1,0 +1,36 @@
+SMOGCAST A1.3 - SERIAL BASELINE VERIFICATION
+
+Dataset validation
+------------------
+Initial-condition records: 4,096 / 4,096 - PASS
+Unique initial grid coordinates: 4,096 - PASS
+Hourly forcing records: 196,608 / 196,608 - PASS
+Unique (hour,row,col) forcing keys: 196,608 - PASS
+Metadata: 64 x 64, 48 hours, synthetic data, seed 42 - PASS
+
+Serial output/reference comparison
+----------------------------------
+Final PM2.5 grid: PASS
+Hourly summary: 48 rows; min/max/mean checks PASS
+Maximum final-grid absolute difference: 4.99866559e-07 ug/m3
+Declared tolerance: 1.1e-06 ug/m3
+Stability: dt=144 s; project-bound limit=145.161 s - PASS
+Observed generated forcing maxima: max|u|=3.398 m/s, max|v|=1.797 m/s.
+
+Interpretation and limitations
+------------------------------
+The Python scalar reference checker is a second implementation of the same
+finite-difference update and documented assumptions. This establishes
+implementation/output consistency for the development dataset; it is not an
+instructor-supplied expected-output comparison and does not establish physical
+calibration.
+
+The CCP scenario specifies crop-burning inflow through the eastern boundary,
+but the supplied CSV schema does not provide a separate boundary concentration
+or flux. The current C++ code retains its documented zero-gradient boundary
+rule. Do not claim that eastern inflow has been implemented until the required
+boundary data/rule is confirmed and added.
+
+The source is C++17. The existing serial.exe is retained from the supplied
+Windows project archive. Rebuild it on the target Windows machine using the
+compiler command in README.md before relying on the executable.

@@ -1,0 +1,29 @@
+{
+    "project": "SmogCast",
+    "dataset_type": "Synthetic",
+    "location_reference": "Lahore-inspired grid",
+    "rows": 480,
+    "columns": 480,
+    "simulation_hours": 48,
+    "time_step_hours": 1,
+    "random_seed": 42,
+    "initial_conditions": {
+        "file": "initial_conditions.csv",
+        "variable": "PM2.5",
+        "unit": "micrograms_per_cubic_meter"
+    },
+    "hourly_inputs": {
+        "file": "hourly_forcing.csv",
+        "emission_unit": "micrograms_per_cubic_meter_per_hour",
+        "wind_unit": "meters_per_second",
+        "temperature_unit": "degrees_Celsius",
+        "humidity_unit": "percent"
+    },
+    "note": "Synthetic teaching/performance data; not measured Lahore observations.",
+    "generation": {
+        "method": "Spatial Gaussian and trigonometric terms precomputed; wind components clipped to the project limit.",
+        "max_abs_wind_component_m_s": 3.0,
+        "expected_initial_records": 230400,
+        "expected_forcing_records": 11059200
+    }
+}

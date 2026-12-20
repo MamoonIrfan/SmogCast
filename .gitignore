@@ -1,0 +1,24 @@
+# Large generated datasets
+03_Serial_Baseline/dataset/SmogCast_Datasets/M/hourly_forcing.csv
+
+# Generated output files
+03_Serial_Baseline/output/
+
+# Executables
+*.exe
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
