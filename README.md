@@ -195,3 +195,4 @@ The serial implementation is intended to serve as the correctness reference for 
 ## 12. Project integrity
 
 The datasets are synthetic and must not be described as real Lahore monitoring measurements. Team members should review and understand the submitted source code, numerical assumptions and performance claims. AI assistance was used for explanation, debugging and documentation support; all claims should be checked against the actual project evidence and course instructions.
+ 
