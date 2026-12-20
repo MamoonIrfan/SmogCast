@@ -207,3 +207,4 @@ For comparable runs:
 ## 11. A1.3 completion status
 
 The tier-configurable serial C++ implementation supports DEV, S and M configurations. S and M datasets have been generated using the corrected generator, both simulations completed, and all three configurations passed the independent numerical-reference comparison. The DEV wind-component warning and the physical-model limitations above remain explicitly documented.
+ 
